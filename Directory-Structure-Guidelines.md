@@ -1,0 +1,54 @@
+A common directory structure allows for consistency across tools while easing the automation of some development processes. The following structure should be followed:
+
+- .gitignore 
+- app.min.css
+- app.min.js
+- ToolConfig.xml
+- ToolGui.html
+- ToolIcon.png
+- Tool.Rproj
+- Supporting_Macros
+    - Data
+        - ToolData1.yxdb
+        - ToolData2.yxdb
+        - ToolData1.rds
+        - ToolData2.rds
+    - Helper_Macros
+        - Data
+            - Helper1.yxdb
+            
+        - Helper1.yxmc
+        - Helper2.yxmc
+    - Tool.yxmc
+    - Tool1.R
+    - README.Rmd
+    - README.md
+- Supporting_Files
+    - Gui
+        - App/
+        - layout.html
+        - overrides.yaml
+        - README.Rmd
+        - README.md
+    - Samples    
+        - Data
+             - Data1.yxdb
+             - Data2.yxdb
+        - Tool.yxmd
+        - README.Rmd
+        - README.md
+    - Tests
+        - _tests.json
+        - Data
+             - Data1.yxdb
+             - Data2.yxdb
+        - Test.yxmd
+        - README.Rmd
+        - README.md
+    - Help
+        - README.Rmd
+        - README.md
+    - Notes
+        - 01_Note.Rmd
+        - 02_Note.Rmd
+    - README.md
