@@ -1,4 +1,3 @@
-## Rally Components
 * _Theme_: Predictive Refresh
     + _Feature_: Tool
         + _Story_: UI Refresh
