@@ -1,4 +1,4 @@
-* _Theme_: Predictive Refresh
+* _Initiative_: Predictive Refresh
     + _Feature_: Tool
         + _Story_: UI Refresh
             + _Task_: Convert existing UI to HTML/JS
